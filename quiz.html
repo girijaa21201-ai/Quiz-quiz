@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>Quiz App - Girija</title>
+<style>body{font-family:Arial;text-align:center;background:#e8f5e9}
+button{padding:10px;margin:5px;width:200px}</style>
+</head>
+<body>
+<h1>HTML Quiz 🧠</h1>
+<p id="q">HTML full form enna?</p>
+<button onclick="check('a')">Hyper Text Markup Language</button><br>
+<button onclick="check('b')">High Text Machine Language</button><br>
+<p id="res"></p>
+<script>
+function check(ans){
+document.getElementById("res").innerText = ans=='a' ? "Correct! 🎉" : "Wrong, try again pa!";
+}
+</script>
+</body>
+</html>
